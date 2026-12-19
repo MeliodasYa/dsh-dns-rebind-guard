@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-dns-rebind-guard
+      name: "dsh-dns-rebind-guard"
